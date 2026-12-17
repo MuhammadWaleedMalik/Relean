@@ -7,17 +7,17 @@ import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 
 // Pages
-import Home from './pages/Home';
-import About from './pages/About';
-import Pricing from './pages/Pricing';
-import Contact from './pages/Contact';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Dashboard from './pages/Dashboard';
-import Explore from './pages/Explore';
-import Terms from './pages/Terms';
-import Privacy from './pages/Privacy';
-import Cookies from './pages/Cookies';
+import Home from './views/Home';
+import About from './views/About';
+import Pricing from './views/Pricing';
+import Contact from './views/Contact';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Dashboard from './views/Dashboard';
+import Explore from './views/Explore';
+import Terms from './views/Terms';
+import Privacy from './views/Privacy';
+import Cookies from './views/Cookies';
 
 function App() {
   return (

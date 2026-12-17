@@ -39,19 +39,19 @@ const Contact: React.FC = () => {
       icon: Phone,
       title: 'Phone',
       details: '+923444675899',
-      link: 'tel:+923444675899'
+      link: 'tel:12345678'
     },
     {
       icon: Mail,
       title: 'Email',
       details: 'pythoncoderexpert@gmail.com',
-      link: 'mailto:pythoncoderexpert@gmail.com'
+      link: 'mailto:almonet@info.com'
     },
     {
       icon: Mail,
       title: 'Support Email',
       details: 'pythonatewaleed@gmail.com',
-      link: 'mailto:pythonatewaleed@gmail.com'
+      link: 'mailto:almonet@info.com'
     },
     {
       icon: MapPin,
